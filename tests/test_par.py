@@ -1,0 +1,5 @@
+from funciones.par import es_par
+def test_numero_par():
+    assert es_par(4) == True
+def test_numero_impar():
+    assert es_par(5) == False
